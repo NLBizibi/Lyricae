@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "catalog_version": "2026.12.09",
+  "generated_at": "2026-12-09T09:21:11+00:00",
+  "source": {
+    "wiki": "https://n-oubliez-pas-les-paroles.fandom.com/fr",
+    "api": "https://n-oubliez-pas-les-paroles.fandom.com/fr/api.php",
+    "license": "CC-BY-SA"
+  },
+  "stats": {
+    "pages_listed": 6966,
+    "pages_selected": 6966,
+    "pages_fetched": 6966,
+    "pages_missing": 0,
+    "stubs": 3613,
+    "song_candidates": 6683,
+    "songs_parsed": 3034,
+    "songs_with_lyrics": 3034,
+    "stanzas": 25181,
+    "lines": 138075,
+    "blanks": 35397,
+    "matched": 33680,
+    "partial": 1281,
+    "orphan": 436,
+    "duration_seconds": 43.7,
+    "api_requests": 0
+  },
+  "assets": [
+    {
+      "name": "catalog.db",
+      "size": 27860992,
+      "sha256": "4324e2e1da802b8b6fba9aab638ef052eafd565b82ee5cee5c36014f89cedf68"
+    }
+  ]
+}
